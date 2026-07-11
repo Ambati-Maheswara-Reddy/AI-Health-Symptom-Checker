@@ -1,0 +1,10 @@
+# Core
+flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+
+# IBM Watsonx.ai SDK — requires Python 3.11+
+ibm-watsonx-ai==1.5.14
+
+# Production WSGI server
+gunicorn==22.0.0
